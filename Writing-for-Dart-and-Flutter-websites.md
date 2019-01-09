@@ -45,7 +45,7 @@ Follow these rules when creating links:
   * [{{site.dart_api}}/dev/dart-core/Object-class.html](https://api.dartlang.org/dev/dart-core/Object-class.html)
   * [{{site.dart_api}}/{{site.data.pkg-vers.SDK.channel}}/dart-core/Object-class.html](https://api.dartlang.org/stable/dart-core/Object-class.html)
 
-
+Also see: https://github.com/dart-lang/site-www/wiki/Referring-to-API-docs
 
 ## Images
 
