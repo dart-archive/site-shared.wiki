@@ -82,10 +82,8 @@ Here's a typical example:
 
 ```
 ---
-layout: default
-title: Performance
-description: "Track the performance of your Dart code using benchmarks."
-permalink: /performance
+title: Tools
+description: The tools that support the Dart language.
 ---
 ```
 
@@ -93,30 +91,22 @@ Here's a bigger example:
 
 ```
 ---
-layout: default
-title: "Install Dart"
-description: "The bundles that support the Dart language."
-permalink: /install
-toc: false
-
+title: Dart SDK Archive
+short-title: Archive
+description: Download specific stable and dev channel versions of the Dart SDK and the Dart API documentation.
 js:
-- url: archive/assets/install.js
+- url: /tools/sdk/archive/out/web/download_archive.dart.js
+  defer: true
+- url: /tools/sdk/archive/assets/install.js
   defer: true
 ---
 ```
 
-The **permalink:** tag is not required for non-index files
-inside of collections, such as articles, tutorials, codelabs, and guides.
-The permalink is required for all other files and all index files.
-
-The **permalink:** tag must not end with a `/`.
-It's `/install`, not `/install/`.
-
-Use **toc: false** to remove a TOC from a page that would ordinarily have one.
-Use the value **true** to do the opposite.
+The **title:** tag is used for the title displayed on the page and (if no **short-title** tag is present)
+in the tab.
 
 The **description:** tag replaces the default sharing text
-(what you see on Twitter, Facebook, G+), but doesn't seem to.
+(what you see on Twitter, Facebook, G+).
 
 Add an **image:** tag to replace the default sharing image. For example:
 
@@ -126,9 +116,16 @@ image: https://www.dartlang.org/samples/images/frontpage-sample.png
 
 [TODO: Check what the path should be. Changes made in [dart-lang/site-webdev#799](https://github.com/dart-lang/site-webdev/pull/799) use a relative path. site-ww doesn't have any page-specific images, but [#319](https://github.com/dart-lang/site-www/pull/319) is the corresponding PR.]
 
+Use **toc: false** to remove a TOC from a page that would ordinarily have one.
+Use the value **true** to do the opposite.
+
+You might see a **permalink:** tag; it's used only for dart-lang sites, not for flutter.
+On dart-lang/site-*, specifying **permalink:** may be required for index files and
+for files that aren't in collections (such as articles, tutorials, codelabs, and guides).
+
 If a file contains obsolete content, but we aren't ready to remove
 it entirely, watermark the page using **obsolete: true**.
 
-There are other YAML fields used by specific collections, such
+Other YAML fields are used by specific collections, such
 as **nextpage:**, **prevpage:**, **written:**, **updated:**,
 and **category**.
