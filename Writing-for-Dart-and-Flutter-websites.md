@@ -55,6 +55,7 @@ Use zopfli to compress PNGs.
 
 Then run it as described in https://ariya.io/2016/06/using-zopfli-to-optimize-png-images.
 
+[TODO: move this section to a new page that talks more about images, assets, etc.]
 
 ## Code
 
@@ -64,6 +65,8 @@ Keep code valid and foolproof. People love to copy-paste code.
 * If you need to give bad examples,
   make it impossible to mistake them for good ones.
   (See [Effective Dart: Usage](https://www.dartlang.org/guides/language/effective-dart/usage) for a nice scheme.)
+
+[TODO: move this section to a new page that talks about how we auto-include code?]
 
 
 ## Markdown and HTML
