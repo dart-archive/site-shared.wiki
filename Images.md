@@ -1,3 +1,11 @@
+## Compressing
+
+Most site have a gulp task that can be used to compress all images, for example:
+
+```terminal
+npx gulp compress-images [--path=some/path]
+```
+
 ## Centering
 
 Ways to center an image, while allowing it to be responsive:
