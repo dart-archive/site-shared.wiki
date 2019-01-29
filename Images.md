@@ -15,6 +15,8 @@ Ways to center an image, while allowing it to be responsive:
 {:.text-center}
 ```
 
+The previous example must be be preceded and followed by a blank line so that the `text-center` class is applied to the paragraph that will be wrapping the image.
+
 This one adds padding after the image too:
 
 ```html
