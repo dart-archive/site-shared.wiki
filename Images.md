@@ -28,12 +28,11 @@ This one adds padding after the image too:
 If you know that your image will fit within the page as rendered on your smallest target device, then you can use the following:
 
 ```
-{% asset 'ui/AnimatedBuilder-WidgetTree.png'
-    alt="AnimatedBuilder widget tree" class="d-block mx-auto" width="160px" %}
+{% asset path/file.ext class="d-block mx-auto" width="160px" ... %}
 ```
 
 ```markdown
 ![AnimatedBuilder widget tree][]{:.mx-auto.d-block}
 
-[AnimatedBuilder widget tree]: {% asset 'ui/AnimatedBuilder-WidgetTree.png' @path %}
+[AnimatedBuilder widget tree]: {% asset path/file.ext @path %}
 ```
