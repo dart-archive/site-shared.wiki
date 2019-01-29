@@ -11,6 +11,21 @@ npx gulp compress-images [--path=some/path]
 Ways to center an image, while allowing it to be responsive:
 
 ```
+{% asset path/file.ext class="mw-100" alt="..." %}
+{:.text-center}
+```
+
+This one adds padding after the image too:
+
+```html
+<div class="text-center mb-4">
+  {% asset path/file.ext class="mw-100" alt="..." %}
+</div>
+```
+
+If you know that your image will fit within the page as rendered on your smallest target device, then you can use the following:
+
+```
 {% asset 'ui/AnimatedBuilder-WidgetTree.png'
     alt="AnimatedBuilder widget tree" class="d-block mx-auto" width="160px" %}
 ```
@@ -19,14 +34,4 @@ Ways to center an image, while allowing it to be responsive:
 ![AnimatedBuilder widget tree][]{:.mx-auto.d-block}
 
 [AnimatedBuilder widget tree]: {% asset 'ui/AnimatedBuilder-WidgetTree.png' @path %}
-```
-
-This one adds padding after the image too:
-
-```html
-<div class="text-center mb-4">
-  {% asset ui/animations/photohero-class.png
-      alt="PhotoHero class widget tree"
-      class="mw-100" %}
-</div>
 ```
