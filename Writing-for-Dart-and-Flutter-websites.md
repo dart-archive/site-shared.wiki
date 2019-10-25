@@ -14,9 +14,9 @@ Follow these rules when creating links:
   site-shared site. Examples:
   * **Use `/guides/get-started`**
     _(not `/guides/get-started.html` or `/guides/get-started/` or
-    `https://www.dartlang.org/guides/get-started.html`)._
+    `https://dart.dev/guides/get-started.html`)._
   * **Use `/guides`**_(not `/guides/` or `/guides/index.html` or
-    `https://www.dartlang.org/guides/`)._
+    `https://dart.dev/guides/`)._
 
 * If you're editing an `index.html` or `index.md` page,
   don't use relative links. Instead, use links that **start** with `/`.
@@ -38,12 +38,12 @@ Follow these rules when creating links:
   **do not embed the version** (unless you really want that).
   Consider omitting URL pieces that the server doesn't require.
   For example, don't link to
-  [https://api.dartlang.org/1.12.2/dart-core/Object-class.html](https://api.dartlang.org/1.12.2/dart-core/Object-class.html).
+  [https://api.dart.dev/stable/2.6.0/dart-core/Object-class.html](https://api.dart.dev/stable/2.6.0/dart-core/Object-class.html).
   Instead, change the version string to either **stable** or **dev**
   (or use `{{site.data.pkg-vers.SDK.channel}})`:
-  * [{{site.dart_api}}/stable/dart-core/Object-class.html](https://api.dartlang.org/stable/dart-core/Object-class.html)
-  * [{{site.dart_api}}/dev/dart-core/Object-class.html](https://api.dartlang.org/dev/dart-core/Object-class.html)
-  * [{{site.dart_api}}/{{site.data.pkg-vers.SDK.channel}}/dart-core/Object-class.html](https://api.dartlang.org/stable/dart-core/Object-class.html)
+  * [{{site.dart_api}}/stable/dart-core/Object-class.html](https://api.dart.dev/stable/dart-core/Object-class.html)
+  * [{{site.dart_api}}/dev/dart-core/Object-class.html](https://api.dart.dev/dev/dart-core/Object-class.html)
+  * [{{site.dart_api}}/{{site.data.pkg-vers.SDK.channel}}/dart-core/Object-class.html](https://api.dart.dev/stable/dart-core/Object-class.html)
 
 Also see: https://github.com/dart-lang/site-www/wiki/Referring-to-API-docs
 
@@ -64,7 +64,7 @@ Keep code valid and foolproof. People love to copy-paste code.
 * Avoid giving bad examples, whenever possible.
 * If you need to give bad examples,
   make it impossible to mistake them for good ones.
-  (See [Effective Dart: Usage](https://www.dartlang.org/guides/language/effective-dart/usage) for a nice scheme.)
+  (See [Effective Dart: Usage](https://dart.dev/guides/language/effective-dart/usage) for a nice scheme.)
 
 [TODO: move this section to a new page that talks about how we auto-include code?]
 
@@ -114,10 +114,10 @@ The **description:** tag replaces the default sharing text
 Add an **image:** tag to replace the default sharing image. For example:
 
 ```
-image: https://www.dartlang.org/samples/images/frontpage-sample.png
+image: https://dart.dev/tutorials/server/images/flowchart.png
 ```
 
-[TODO: Check what the path should be. Changes made in [dart-lang/site-webdev#799](https://github.com/dart-lang/site-webdev/pull/799) use a relative path. site-ww doesn't have any page-specific images, but [#319](https://github.com/dart-lang/site-www/pull/319) is the corresponding PR.]
+[TODO: Check what the path should be. Changes made in [dart-lang/site-webdev#799](https://github.com/dart-lang/site-webdev/pull/799) use a relative path. site-www doesn't have any page-specific images, but [#319](https://github.com/dart-lang/site-www/pull/319) is the corresponding PR.]
 
 Use **toc: false** to remove a TOC from a page that would ordinarily have one.
 Use the value **true** to do the opposite.
