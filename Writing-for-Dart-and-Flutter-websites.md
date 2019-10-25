@@ -114,7 +114,7 @@ The **description:** tag replaces the default sharing text
 Add an **image:** tag to replace the default sharing image. For example:
 
 ```
-image: https://dart.dev/path/to/sharing/image.png
+image: 'https://dart.dev/path/to/sharing/image.png'
 ```
 
 [TODO: Check what the path should be. Changes made in [dart-lang/site-webdev#799](https://github.com/dart-lang/site-webdev/pull/799) use a relative path. site-www doesn't have any page-specific images, but [#319](https://github.com/dart-lang/site-www/pull/319) is the corresponding PR.]
