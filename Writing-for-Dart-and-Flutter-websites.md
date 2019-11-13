@@ -6,6 +6,38 @@ Other resources:
 * READMEs for individual sites' repos
 
 
+## Semantic line breaks
+
+Break lines at sentences and on phrases within sentences, and
+have <= 80 characters per line.
+Info on semantic line breaks:
+* https://rhodesmill.org/brandon/2012/one-sentence-per-line/
+* https://sembr.org/
+
+**A tweak:** Make sure it's obvious when
+a sentence continues on another line.
+For example, consider adding a word at the end of the first line instead of
+at the beginning of the second line.
+That way future editors and reviewers are
+more likely to notice that
+another line might be affected by the edit.
+
+For example, we might have used this code for the
+second sentence of the previous paragraph:
+
+```
+For example, consider adding a word at the end of the first line
+instead of at the beginning of the second line.
+```
+
+Instead we used this, to make it clear that
+a clarifying phrase follows the first line:
+
+```
+For example, consider adding a word at the end of the first line instead of
+at the beginning of the second line.
+```
+
 ## URLs
 
 Follow these rules when creating links:
