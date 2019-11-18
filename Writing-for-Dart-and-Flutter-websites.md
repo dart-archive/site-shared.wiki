@@ -8,7 +8,8 @@ Other resources:
 
 ## Semantic line breaks
 
-Break lines at sentences and on phrases within sentences, and
+To avoid unnecessary diffs,
+break lines at sentences and on phrases within sentences, and
 have <= 80 characters per line.
 Info on semantic line breaks:
 * https://rhodesmill.org/brandon/2012/one-sentence-per-line/
