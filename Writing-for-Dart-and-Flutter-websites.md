@@ -39,6 +39,15 @@ For example, consider adding a word at the end of the first line instead of
 at the beginning of the second line.
 ```
 
+If we subsequently shorten a phrase, it still stays on its own line.
+Fewer diffs!
+
+```
+Maybe add after the first line, not
+at the beginning of the second line.
+```
+
+
 ## URLs
 
 Follow these rules when creating links:
