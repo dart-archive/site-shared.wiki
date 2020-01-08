@@ -8,44 +8,48 @@ Other resources:
 
 ## Semantic line breaks
 
-To avoid unnecessary diffs,
-break lines at sentences and on phrases within sentences, and
-have <= 80 characters per line.
-Info on semantic line breaks:
-* https://rhodesmill.org/brandon/2012/one-sentence-per-line/
-* https://sembr.org/
+To make revisions and diff review easier, follow these rules:
 
-**A tweak:** Make sure it's obvious when
-a sentence continues on another line.
-For example, consider adding a word at the end of the first line instead of
-at the beginning of the second line.
-That way future editors and reviewers are
-more likely to notice that
-another line might be affected by the edit.
+* Have **<= 80 characters per line.**
+  (Some long URLs make that impossible... but try.)
+* Break lines at sentences and (unless the sentence is very short)
+  on **phrases within sentences.**
+* Make sure it's obvious when
+  a sentence continues on another line.
+  For example, consider adding a word at the end of the first line instead of at
+  the beginning of the second line.
+  That way future editors and reviewers are
+  more likely to notice that
+  another line might be affected by the edit.
 
 For example, we might have used this code for the
-second sentence of the previous paragraph:
+second sentence of the last bullet above:
 
 ```
-For example, consider adding a word at the end of the first line
-instead of at the beginning of the second line.
+  For example, consider adding a word at the end of the first line
+  instead of at the beginning of the second line.
 ```
 
 Instead we used this, to make it clear that
 a clarifying phrase follows the first line:
 
 ```
-For example, consider adding a word at the end of the first line instead of
-at the beginning of the second line.
+  For example, consider adding a word at the end of the first line instead of at
+  the beginning of the second line.
 ```
 
-If we subsequently shorten a phrase, it still stays on its own line.
+If we subsequently shorten a phrase, it still stays on its own line, even
+if the resulting sentence is <= 80 characters.
 Fewer diffs!
 
 ```
-Maybe add after the first line, not
-at the beginning of the second line.
+  Maybe put a word on the first line instead of
+  the beginning of the second line.
 ```
+
+More info on semantic line breaks:
+* https://rhodesmill.org/brandon/2012/one-sentence-per-line/
+* https://sembr.org/
 
 
 ## URLs
