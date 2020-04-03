@@ -1,5 +1,14 @@
 This page has information and links that might come in handy as you develop content for Dart and Flutter websites.
 
+Contents of this page:
+* [Semantic line breaks (<=80 chars)](#semantic-line-breaks)
+* [URLs](#urls)
+* [Images](#images)
+* [Code](#code)
+* [Markdown and HTML](#markdown-and-html)
+* [Top matter (YAML)](#top-matter-yaml)
+* [Asides (notes, tips, warnings, ...)](#asides)
+
 Other resources:
 
 * [Google Developer Documentation Style Guide](https://developers.google.com/style/)
@@ -178,3 +187,24 @@ it entirely, watermark the page using **obsolete: true**.
 Other YAML fields are used by specific collections, such
 as **nextpage:**, **prevpage:**, **written:**, **updated:**,
 and **category**.
+
+## Asides
+
+You'll see `<aside>` used on some older pages for colored boxes:
+notes, tips, warnings, and so on.
+That's old. Here's the new way to create these boxes:
+
+```
+{{site.alert.tip}}
+  Tip text goes here.
+{{site.alert.end}}
+...
+{{site.alert.important}}
+  Important text goes here.
+{{site.alert.end}}
+```
+
+You can see the full list of aside/alert types
+in your site repo's `_config.yml` file.
+For example, search for `alert:` in
+[Flutter's `_config.yml` file](https://github.com/flutter/website/blob/master/_config.yml).
