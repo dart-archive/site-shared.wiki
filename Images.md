@@ -1,1 +1,1 @@
-This page has moved to https://github.com/dart-lang/site-shared/blob/master/doc/images.md.
+This contents of this page have moved to https://github.com/dart-lang/site-shared/blob/master/doc/images.md.
