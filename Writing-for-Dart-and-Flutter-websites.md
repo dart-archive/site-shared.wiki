@@ -1,1 +1,1 @@
-The contents of this page have moved to https://github.com/dart-lang/site-shared/blob/master/doc/writing-for-dart-and-flutter-websites.md.
+The contents of this page have moved to https://github.com/dart-lang/site-shared/blob/main/doc/writing-for-dart-and-flutter-websites.md.
