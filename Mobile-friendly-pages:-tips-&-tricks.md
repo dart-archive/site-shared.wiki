@@ -1,1 +1,1 @@
-The contents of this page have moved to https://github.com/dart-lang/site-shared/blob/master/doc/mobile-friendly-pages.md.
+The contents of this page have moved to https://github.com/dart-lang/site-shared/blob/main/doc/mobile-friendly-pages.md.
